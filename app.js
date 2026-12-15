@@ -285,13 +285,13 @@
   const availabilityBanner=document.getElementById("availability-banner");
   const availabilityDismiss=document.getElementById("availability-dismiss");
   try {
-    if(window.localStorage.getItem("portfolio-availability-banner-dismissed")==="true") {
+    if(window.localStorage.getItem("portfolio-availability-banner-dismissed-v2")==="true") {
       availabilityBanner?.remove();
     }
   } catch(_) {}
   availabilityDismiss?.addEventListener("click",()=>{
     availabilityBanner?.remove();
-    try { window.localStorage.setItem("portfolio-availability-banner-dismissed","true"); } catch(_) {}
+    try { window.localStorage.setItem("portfolio-availability-banner-dismissed-v2","true"); } catch(_) {}
   });
 
   const header=document.getElementById("site-header");
