@@ -162,6 +162,14 @@
   function render(){
     const root=document.getElementById("app");
     root.innerHTML=`
+      <div class="availability-banner" id="availability-banner" role="status">
+        <div class="availability-banner-inner wrap">
+          <span class="availability-mark" aria-hidden="true"></span>
+          <span class="availability-kicker">AVAILABILITY</span>
+          <span class="availability-copy">Offline until <strong>March 2027</strong></span>
+          <button class="availability-dismiss" id="availability-dismiss" type="button" aria-label="Dismiss availability banner" title="Dismiss">×</button>
+        </div>
+      </div>
       <a class="skip-link" href="#main">Skip to content</a>
       <header class="site-header" id="site-header">
         <nav class="main-nav wrap" aria-label="Main navigation">
@@ -206,7 +214,6 @@
               <h1 id="hero-title" class="hero-title"><span class="title-mask"><span>nvim</span></span><span class="title-mask sony"><span>~/leon.</span></span><span class="title-mask sony command-third"><span>profile</span></span></h1>
               <div class="hello-row"><span>↳ Hello</span><p>I'm Leon — a developer working across <b>Linux and Android</b>. I build apps, desktop environments, Android TV experiences and low-level experiments, and I like making software feel right <em>from the surface down.</em></p></div>
               <div class="hero-actions"><a class="pill-button white" href="#work">Selected work ${arrow(true)}</a>${external(C.identity.github,"github.com/Jackson4Rocks "+arrow(),"pill-button outline")}</div>
-              <div class="hero-note"><span>Offline until March 2027</span></div>
             </div>
             <div class="hero-visual">
               ${editorMarkup()}
@@ -274,6 +281,18 @@
   }
 
   render();
+
+  const availabilityBanner=document.getElementById("availability-banner");
+  const availabilityDismiss=document.getElementById("availability-dismiss");
+  try {
+    if(window.localStorage.getItem("portfolio-availability-banner-dismissed")==="true") {
+      availabilityBanner?.remove();
+    }
+  } catch(_) {}
+  availabilityDismiss?.addEventListener("click",()=>{
+    availabilityBanner?.remove();
+    try { window.localStorage.setItem("portfolio-availability-banner-dismissed","true"); } catch(_) {}
+  });
 
   const header=document.getElementById("site-header");
   const navLinks=[...document.querySelectorAll("[data-nav]")];
