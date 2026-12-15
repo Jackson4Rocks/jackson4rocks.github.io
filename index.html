@@ -994,6 +994,23 @@ body{font-size:15px}
 /* Retro98 uses the supplied in-app screenshot as its project preview. */
 .feature-preview[data-preview="retro"]{padding:0;background:#000}
 .feature-preview[data-preview="retro"] .retro98-screenshot{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:contain}
+
+/* Dismissible availability notice */
+.availability-banner{position:relative;z-index:110;width:100%;border-bottom:1px solid #292929;background:linear-gradient(90deg,#101010 0%,#080808 48%,#101010 100%);}
+.availability-banner-inner{display:flex;align-items:center;gap:11px;min-height:48px;padding-top:5px;padding-bottom:5px;}
+.availability-mark{width:8px;height:8px;flex:0 0 auto;border:1px solid #bdbdbd;border-radius:50%;background:#777;box-shadow:0 0 12px rgba(255,255,255,.14);}
+.availability-kicker{color:#888;font:9px var(--font-mono);letter-spacing:.13em;text-transform:uppercase;}
+.availability-copy{color:#e8e8e8;font-size:11px;letter-spacing:.005em;}
+.availability-copy strong{color:#fff;font-weight:600;}
+.availability-dismiss{display:grid;place-items:center;width:29px;height:29px;margin-left:auto;padding:0;border:1px solid #343434;border-radius:50%;background:transparent;color:#aaa;font:20px/1 var(--font-sans);cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s;}
+.availability-dismiss:hover{transform:rotate(90deg);border-color:#aaa;background:#eee;color:#000;}
+.availability-dismiss:focus-visible{outline:1px solid #fff;outline-offset:3px;}
+@media(max-width:640px){
+  .availability-banner-inner{min-height:46px;gap:8px;}
+  .availability-kicker{font-size:8px;letter-spacing:.09em;}
+  .availability-copy{font-size:10px;}
+  .availability-dismiss{width:27px;height:27px;}
+}
 </style>
 </head>
 <body>
