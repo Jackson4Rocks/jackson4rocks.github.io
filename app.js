@@ -206,7 +206,7 @@
               <h1 id="hero-title" class="hero-title"><span class="title-mask"><span>nvim</span></span><span class="title-mask sony"><span>~/leon.</span></span><span class="title-mask sony command-third"><span>profile</span></span></h1>
               <div class="hello-row"><span>↳ Hello</span><p>I'm Leon — a developer working across <b>Linux and Android</b>. I build apps, desktop environments, Android TV experiences and low-level experiments, and I like making software feel right <em>from the surface down.</em></p></div>
               <div class="hero-actions"><a class="pill-button white" href="#work">Selected work ${arrow(true)}</a>${external(C.identity.github,"github.com/Jackson4Rocks "+arrow(),"pill-button outline")}</div>
-              <div class="hero-note"><span class="breathing-ring"></span><span>Independent developer · building in the open</span></div>
+              <div class="hero-note"><span>Offline until March 2027</span></div>
             </div>
             <div class="hero-visual">
               ${editorMarkup()}
