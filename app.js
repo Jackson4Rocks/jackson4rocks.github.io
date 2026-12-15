@@ -162,14 +162,6 @@
   function render(){
     const root=document.getElementById("app");
     root.innerHTML=`
-      <div class="availability-banner" id="availability-banner" role="status">
-        <div class="availability-banner-inner wrap">
-          <span class="availability-mark" aria-hidden="true"></span>
-          <span class="availability-kicker">AVAILABILITY</span>
-          <span class="availability-copy">Offline until <strong>March 2027</strong></span>
-          <button class="availability-dismiss" id="availability-dismiss" type="button" aria-label="Dismiss availability banner" title="Dismiss">×</button>
-        </div>
-      </div>
       <a class="skip-link" href="#main">Skip to content</a>
       <header class="site-header" id="site-header">
         <nav class="main-nav wrap" aria-label="Main navigation">
@@ -189,6 +181,14 @@
             <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-sheet"><span></span><span></span><b>Menu</b></button>
           </div>
         </nav>
+      <div class="availability-banner" id="availability-banner" role="status">
+        <div class="availability-banner-inner">
+          <span class="availability-mark" aria-hidden="true"></span>
+          <span class="availability-kicker">CURRENT STATUS</span>
+          <span class="availability-copy">Offline until <strong>March 2027</strong></span>
+          <button class="availability-dismiss" id="availability-dismiss" type="button" aria-label="Dismiss availability banner" title="Dismiss">×</button>
+        </div>
+      </div>
       </header>
 
       <div class="mobile-sheet" id="mobile-sheet" aria-hidden="true">
