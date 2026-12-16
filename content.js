@@ -19,7 +19,7 @@ window.PORTFOLIO_CONTENT = {
       { kind:"field", key:"editor", value:'"Visual Studio Code"', comma:true },
       { kind:"field", key:"side_editor", value:'"Neovim"', comma:true },
       { kind:"field", key:"focus", value:'{ "linux", "android", "low-level" }', comma:true },
-      { kind:"field", key:"building", value:'{ "GlyphOS", "Cipher", "Retro98" }', comma:true },
+      { kind:"field", key:"building", value:'{ "NidhryxOS", "Cipher", "Retro98" }', comma:true },
       { kind:"field", key:"motto", value:'"build · break · fix"', comma:false },
       { kind:"plain", text:"}" },
       { kind:"keyword", text:"return", key:"leon" }
@@ -64,7 +64,7 @@ window.PORTFOLIO_CONTENT = {
       number:"01",
       kind:"Desktop OS · Arch + Wayland",
       state:"Active development",
-      name:"GlyphOS",
+      name:"NidhryxOS",
       tagline:"Every detail. By design.",
       description:"An independent, Nothing-inspired desktop built on Arch Linux and Wayland — with its own shell, command bar, control center and a design-token theme engine. Every value on screen comes from real system state.",
       details:[
@@ -73,9 +73,9 @@ window.PORTFOLIO_CONTENT = {
         "Custom Smithay compositor and bootable ISO are planned next"
       ],
       tech:["Rust","GTK4","Wayland","Arch Linux","Hyprland"],
-      url:"https://github.com/Jackson4Rocks/GlyphOS",
+      url:"https://github.com/Jackson4Rocks/NidhryxOS",
       preview:"glyph",
-      previewNote:"Conceptual mock-up only — the final GlyphOS interface may look substantially different."
+      previewNote:"Conceptual mock-up only — the final NidhryxOS interface may look substantially different."
     },
     {
       number:"02",
@@ -219,7 +219,7 @@ window.PORTFOLIO_CONTENT = {
     }
   ],
   lab: [
-    ["GlyphOS","Planned","glyphwm + a bootable image","Replace the Hyprland adapter with a custom Smithay compositor, then package a live ISO and installer."],
+    ["NidhryxOS","Planned","glyphwm + a bootable image","Replace the Hyprland adapter with a custom Smithay compositor, then package a live ISO and installer."],
     ["Oryn Player","Next","Real playback","MediaStore scanning, artwork and metadata, an ExoPlayer engine, queue, repeat, shuffle and lock-screen controls."],
     ["CathodeOS","Ongoing","Generic x86_64 hardware","Keep testing the PC path — boot, graphics, audio, Wi-Fi and suspend across more machines."],
     ["Cipher Launcher","Ongoing","Small-screen polish","Keep refining the compact launcher, protected spaces and the interactions that make a tiny display usable."]
