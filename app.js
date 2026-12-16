@@ -259,7 +259,7 @@
 
         <section class="section gh-dashboard-section" id="github" aria-labelledby="gh-title">
           <div class="section-heading">
-            <div>\${sectionLabel("04","GitHub / live dashboard")}<h2 id="gh-title">The work is <em>out there.</em></h2></div>
+            <div>${sectionLabel("04","GitHub / live dashboard")}<h2 id="gh-title">The work is <em>out there.</em></h2></div>
             <p class="heading-side-copy">A live, read-only view of my public repositories, stars, languages and recent activity. The repositories remain the source of truth.</p>
           </div>
 
@@ -304,9 +304,9 @@
                   <p class="gh-block-subtitle">Search and sort the public repositories on GitHub.</p>
                 </div>
                 <div class="gh-repo-controls">
-                  <label class="skip-link" for="gh-repo-search">Search repositories</label>
+                  <label class="gh-sr-only" for="gh-repo-search">Search repositories</label>
                   <input class="gh-search" id="gh-repo-search" type="search" placeholder="Find a repository…" autocomplete="off">
-                  <label class="skip-link" for="gh-repo-sort">Sort repositories</label>
+                  <label class="gh-sr-only" for="gh-repo-sort">Sort repositories</label>
                   <select class="gh-sort" id="gh-repo-sort" aria-label="Sort repositories">
                     <option value="updated">Recently updated</option>
                     <option value="stars">Most stars</option>
