@@ -181,14 +181,6 @@
             <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-sheet"><span></span><span></span><b>Menu</b></button>
           </div>
         </nav>
-      <div class="availability-banner" id="availability-banner" role="status">
-        <div class="availability-banner-inner">
-          <span class="availability-mark" aria-hidden="true"></span>
-          <span class="availability-kicker">CURRENT STATUS</span>
-          <span class="availability-copy">Offline until <strong>March 2027</strong></span>
-          <button class="availability-dismiss" id="availability-dismiss" type="button" aria-label="Dismiss availability banner" title="Dismiss">×</button>
-        </div>
-      </div>
       </header>
 
       <div class="mobile-sheet" id="mobile-sheet" aria-hidden="true">
@@ -282,18 +274,6 @@
   }
 
   render();
-
-  const availabilityBanner=document.getElementById("availability-banner");
-  const availabilityDismiss=document.getElementById("availability-dismiss");
-  try {
-    if(window.localStorage.getItem("portfolio-availability-banner-dismissed-v2")==="true") {
-      availabilityBanner?.remove();
-    }
-  } catch(_) {}
-  availabilityDismiss?.addEventListener("click",()=>{
-    availabilityBanner?.remove();
-    try { window.localStorage.setItem("portfolio-availability-banner-dismissed-v2","true"); } catch(_) {}
-  });
 
   const header=document.getElementById("site-header");
   const navLinks=[...document.querySelectorAll("[data-nav]")];
