@@ -174,7 +174,6 @@
             <a href="#about" data-nav="about">About</a>
             <a href="#work" data-nav="work">Work</a>
             <a href="#lab" data-nav="lab">Lab</a>
-            <a href="#github" data-nav="github">GitHub</a>
             <a href="#contact" data-nav="contact">Contact</a>
           </div>
           <div class="nav-actions">
@@ -199,7 +198,6 @@
           <a href="#about" data-menu-link="about"><small>01</small>About <span>↗</span></a>
           <a href="#work" data-menu-link="work"><small>02</small>Work <span>↗</span></a>
           <a href="#lab" data-menu-link="lab"><small>03</small>Lab <span>↗</span></a>
-          <a href="#github" data-menu-link="github"><small>04</small>GitHub <span>↗</span></a>
           <a href="#contact" data-menu-link="contact"><small>05</small>Contact <span>↗</span></a>
         </nav>
         <div class="mobile-sheet-bottom">
@@ -257,112 +255,8 @@
         </section>
 
 
-        <section class="section gh-dashboard-section" id="github" aria-labelledby="gh-title">
-          <div class="section-heading">
-            <div>${sectionLabel("04","GitHub / live dashboard")}<h2 id="gh-title">The work is <em>out there.</em></h2></div>
-            <p class="heading-side-copy">A live, read-only view of my public repositories, stars, languages and recent activity. The repositories remain the source of truth.</p>
-          </div>
-
-          <div class="gh-dashboard">
-            <div class="gh-dashboard-status" id="gh-dashboard-status" data-state="loading" role="status">
-              <span class="gh-status-copy"><i class="gh-status-dot" aria-hidden="true"></i><span class="gh-status-text">Connecting to GitHub…</span></span>
-              <button class="gh-refresh" id="gh-refresh" type="button">Refresh ↻</button>
-            </div>
-
-            <div class="gh-overview">
-              <article class="gh-panel gh-profile">
-                <div>
-                  <div class="gh-profile-head">
-                    <img class="gh-avatar" id="gh-avatar" src="https://avatars.githubusercontent.com/u/192235822?v=4&s=160" alt="Leon Sony GitHub avatar" width="64" height="64" loading="lazy">
-                    <div class="gh-profile-identity">
-                      <span class="gh-eyebrow">GitHub profile</span>
-                      <h3 class="gh-profile-name" id="gh-profile-name">Leon Sony</h3>
-                      <span class="gh-handle" id="gh-profile-handle">@Jackson4Rocks</span>
-                    </div>
-                  </div>
-                  <p class="gh-profile-bio" id="gh-profile-bio">Linux, Android and systems projects — updated directly from the public GitHub profile.</p>
-                </div>
-                <div class="gh-profile-foot">
-                  <span class="gh-member-since" id="gh-member-since">Open-source profile</span>
-                  <a class="gh-profile-link" id="gh-profile-link" href="https://github.com/Jackson4Rocks" target="_blank" rel="noopener noreferrer">Open profile <span aria-hidden="true">↗</span></a>
-                </div>
-              </article>
-
-              <div class="gh-stats" aria-label="GitHub statistics">
-                <article class="gh-stat"><span class="gh-stat-label">Public repositories</span><strong class="gh-stat-value" id="gh-stat-repos">—</strong><span class="gh-stat-note" id="gh-stat-repo-note">Loading profile totals</span></article>
-                <article class="gh-stat"><span class="gh-stat-label">Followers</span><strong class="gh-stat-value" id="gh-stat-followers">—</strong><span class="gh-stat-note">Public GitHub profile</span></article>
-                <article class="gh-stat"><span class="gh-stat-label">Stars</span><strong class="gh-stat-value" id="gh-stat-stars">—</strong><span class="gh-stat-note" id="gh-stat-star-note">Across loaded repositories</span></article>
-                <article class="gh-stat"><span class="gh-stat-label">Forks</span><strong class="gh-stat-value" id="gh-stat-forks">—</strong><span class="gh-stat-note" id="gh-stat-fork-note">Across loaded repositories</span></article>
-              </div>
-            </div>
-
-            <section class="gh-panel gh-block" aria-labelledby="gh-repositories-title">
-              <div class="gh-block-head">
-                <div>
-                  <span class="gh-eyebrow">Repository index</span>
-                  <h3 class="gh-block-title" id="gh-repositories-title">Projects, straight from source.</h3>
-                  <p class="gh-block-subtitle">Search and sort the public repositories on GitHub.</p>
-                </div>
-                <div class="gh-repo-controls">
-                  <label class="gh-sr-only" for="gh-repo-search">Search repositories</label>
-                  <input class="gh-search" id="gh-repo-search" type="search" placeholder="Find a repository…" autocomplete="off">
-                  <label class="gh-sr-only" for="gh-repo-sort">Sort repositories</label>
-                  <select class="gh-sort" id="gh-repo-sort" aria-label="Sort repositories">
-                    <option value="updated">Recently updated</option>
-                    <option value="stars">Most stars</option>
-                    <option value="forks">Most forks</option>
-                    <option value="name">Name A–Z</option>
-                  </select>
-                </div>
-              </div>
-              <div class="gh-repo-grid" id="gh-repo-grid" aria-live="polite"></div>
-              <div class="gh-empty" id="gh-repo-empty" hidden>No repository data yet.</div>
-            </section>
-
-            <div class="gh-two-column">
-              <section class="gh-panel gh-block" aria-labelledby="gh-languages-title">
-                <div class="gh-block-head">
-                  <div>
-                    <span class="gh-eyebrow">Code distribution</span>
-                    <h3 class="gh-block-title" id="gh-languages-title">Languages</h3>
-                    <p class="gh-block-subtitle">Primary language by repository count.</p>
-                  </div>
-                </div>
-                <div class="gh-language-list" id="gh-language-list"><div class="gh-empty">Waiting for repository data…</div></div>
-                <p class="gh-language-footnote">A repository-level view, not a byte-for-byte breakdown of source code.</p>
-              </section>
-
-              <section class="gh-panel gh-block" aria-labelledby="gh-activity-title">
-                <div class="gh-block-head">
-                  <div>
-                    <span class="gh-eyebrow">Public event feed</span>
-                    <h3 class="gh-block-title" id="gh-activity-title">Recent activity</h3>
-                    <p class="gh-block-subtitle">Latest events returned by GitHub's public API.</p>
-                  </div>
-                </div>
-                <div class="gh-activity-list" id="gh-activity-list"><div class="gh-empty">Waiting for activity…</div></div>
-              </section>
-            </div>
-
-            <section class="gh-panel gh-terminal" aria-labelledby="gh-terminal-title">
-              <div class="gh-terminal-head">
-                <span class="gh-terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                <span class="gh-terminal-title" id="gh-terminal-title">leon@github: ~</span>
-              </div>
-              <div class="gh-terminal-body">
-                <div class="gh-terminal-output" id="gh-terminal-output" aria-live="polite"></div>
-                <form class="gh-terminal-input-row" id="gh-terminal-form">
-                  <span class="gh-terminal-prompt" aria-hidden="true">$</span>
-                  <input class="gh-terminal-input" id="gh-terminal-input" type="text" placeholder="Type a command…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command">
-                </form>
-                <p class="gh-terminal-hint">Try: help · whoami · projects · github · interests · status · clear</p>
-              </div>
-            </section>
-          </div>
-        </section>
-
         <section class="section contact-section" id="contact" aria-labelledby="contact-title">
-          ${sectionLabel("05","Contact")}
+          ${sectionLabel("04","Contact")}
           <div class="contact-main"><div><h2 id="contact-title">${esc(C.contact.headingA)}<br><em>${esc(C.contact.headingB)}</em></h2><p>${esc(C.contact.body)}</p></div><a class="contact-email" href="mailto:${esc(C.identity.email)}"><span>${esc(C.identity.email)}</span><b>${arrow()}</b></a></div>
           <div class="contact-grid">
             <a href="${esc(C.identity.github)}" target="_blank" rel="noopener noreferrer"><small>GitHub</small><b>@Jackson4Rocks ${arrow()}</b></a>
@@ -374,7 +268,7 @@
       <section class="contribution-section wrap" aria-labelledby="contributions-title">
         <div class="contribution-heading">
           <div>
-            <div class="micro-label">06 / Contribution activity</div>
+            <div class="micro-label">05 / GitHub activity</div>
             <h2 id="contributions-title">Commits, <em>one dot at a time.</em></h2>
           </div>
           <a href="https://github.com/Jackson4Rocks" target="_blank" rel="noopener noreferrer">View GitHub ↗</a>
@@ -403,7 +297,7 @@
 
   const header=document.getElementById("site-header");
   const navLinks=[...document.querySelectorAll("[data-nav]")];
-  const sections=["top","about","work","lab","github","contact"].map(id=>document.getElementById(id)).filter(Boolean);
+  const sections=["top","about","work","lab","contact"].map(id=>document.getElementById(id)).filter(Boolean);
   let frame=false;
   function onScroll(){
     if(frame)return;
