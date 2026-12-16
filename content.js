@@ -73,7 +73,7 @@ window.PORTFOLIO_CONTENT = {
         "Custom Smithay compositor and bootable ISO are planned next"
       ],
       tech:["Rust","GTK4","Wayland","Arch Linux","Hyprland"],
-      url:"https://github.com/Jackson4Rocks/NidhryxOS",
+      url:"https://github.com/Jackson4Rocks/GlyphOS",
       preview:"glyph",
       previewNote:"Conceptual mock-up only — the final NidhryxOS interface may look substantially different."
     },
