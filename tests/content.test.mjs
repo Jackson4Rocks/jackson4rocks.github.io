@@ -9,9 +9,11 @@ const content = readFileSync(join(root, "content.js"), "utf8");
 const app = readFileSync(join(root, "app.js"), "utf8");
 const html = readFileSync(join(root, "index.html"), "utf8");
 
-test("temporary availability and return-date messaging is absent", () => {
+test("the availability banner and return-date messaging are removed", () => {
   const source = [content, app, html].join("\n").toLowerCase();
-  assert.equal(source.includes("currently offline"), false);
+  assert.equal(source.includes("availability-banner"), false);
+  assert.equal(source.includes("availability-dismiss"), false);
+  assert.equal(source.includes("offline until"), false);
   assert.equal(source.includes("march 2027"), false);
 });
 
