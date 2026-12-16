@@ -24,8 +24,8 @@ test("deprecated or excluded projects never appear in site content", () => {
 });
 
 test("the portfolio uses one central project and copy file", () => {
-  assert.match(html, /<script src="content\.js"><\/script>/);
-  assert.match(html, /<script src="app\.js"><\/script>/);
+  assert.match(html, /<script src="content\.js(?:\?[^"]*)?"><\/script>/);
+  assert.match(html, /<script src="app\.js(?:\?[^"]*)?"><\/script>/);
   assert.match(content, /name:"NidhryxOS"/);
   assert.match(content, /name:"OneGlyph"/);
   assert.match(content, /name:"PublivoreTube"/);
@@ -68,4 +68,12 @@ test("the website includes the same animated Pac-Man contribution graph as the p
   assert.match(app, /pacman-contribution-graph-dark\.svg/);
   assert.match(app, /Animated Pac-Man contribution graph/);
   assert.match(index, /\.contribution-graph img/);
+});
+
+
+test("NidhryxOS reflects the current Arch distribution and links to its organisation", () => {
+  assert.match(content, /name:"NidhryxOS"/);
+  assert.match(content, /Arch Linux-based distribution built around KDE Plasma 6 and KWin/);
+  assert.match(content, /url:"https:\/\/github\.com\/NidhryxOS"/);
+  assert.doesNotMatch(content, /glyph-shell|glyphctl|Custom Smithay compositor/);
 });
