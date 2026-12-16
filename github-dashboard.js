@@ -156,7 +156,6 @@
   function renderRepositories(repositories) {
     allRepositories = Array.isArray(repositories) ? repositories.slice() : [];
     applyRepositoryFilters();
-    setText("#gh-repo-count", number(allRepositories.length) + " repositories");
   }
 
   function applyRepositoryFilters() {
@@ -199,18 +198,19 @@
     (repositories || []).forEach(function (repo) {
       if (repo.language) counts[repo.language] = (counts[repo.language] || 0) + 1;
     });
-    const values = Object.keys(counts).map(function (name) {
+    const allValues = Object.keys(counts).map(function (name) {
       return { name: name, count: counts[name] };
     }).sort(function (a, b) {
       return b.count - a.count;
-    }).slice(0, 6);
+    });
 
-    if (!values.length) {
+    if (!allValues.length) {
       container.innerHTML = '<p class="gh-empty">No language data available yet.</p>';
       return;
     }
 
-    const total = values.reduce(function (sum, item) { return sum + item.count; }, 0);
+    const total = allValues.reduce(function (sum, item) { return sum + item.count; }, 0);
+    const values = allValues.slice(0, 6);
     container.innerHTML = values.map(function (item) {
       const percent = Math.round(item.count / total * 100);
       return '<div class="gh-language-row">' +
