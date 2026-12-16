@@ -26,7 +26,7 @@ test("deprecated or excluded projects never appear in site content", () => {
 test("the portfolio uses one central project and copy file", () => {
   assert.match(html, /<script src="content\.js"><\/script>/);
   assert.match(html, /<script src="app\.js"><\/script>/);
-  assert.match(content, /name:"GlyphOS"/);
+  assert.match(content, /name:"NidhryxOS"/);
   assert.match(content, /name:"OneGlyph"/);
   assert.match(content, /name:"PublivoreTube"/);
 });
