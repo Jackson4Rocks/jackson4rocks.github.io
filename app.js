@@ -219,7 +219,7 @@
               ${editorMarkup()}
               <div class="hero-chips">
                 <div><small>Focus</small><b>Linux &amp; Android</b></div>
-                <div><small>Projects</small><b>GlyphOS · Retro98</b></div>
+                <div><small>Projects</small><b>NidhryxOS · Retro98</b></div>
                 <div><small>OS</small><b>Arch Linux</b></div>
                 <div><small>Editor</small><b>Visual Studio Code</b></div>
               </div>
