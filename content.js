@@ -62,20 +62,20 @@ window.PORTFOLIO_CONTENT = {
   featured: [
     {
       number:"01",
-      kind:"Desktop OS · Arch + Wayland",
+      kind:"Linux distribution · Arch + KDE Plasma",
       state:"Active development",
       name:"NidhryxOS",
-      tagline:"Every detail. By design.",
-      description:"An independent, Nothing-inspired desktop built on Arch Linux and Wayland — with its own shell, command bar, control center and a design-token theme engine. Every value on screen comes from real system state.",
+      tagline:"Born beyond the known.",
+      description:"An independent Arch Linux-based distribution built around KDE Plasma 6 and KWin. NidhryxOS focuses on a cohesive visual identity, a polished out-of-the-box experience and practical first-party tools — keeping the flexibility of Arch without reinventing the desktop stack.",
       details:[
-        "glyph-shell panel, dock and control center running on GTK4 + layer-shell",
-        "IPC bus with a glyphctl CLI over a Unix socket",
-        "Custom Smithay compositor and bootable ISO are planned next"
+        "KDE Plasma 6 and KWin as the familiar, flexible desktop foundation",
+        "Arch Linux base with pacman, Archiso and a branded Calamares installation experience",
+        "Planned first-party tools include Nidhryx Welcome and Leviathan, the kernel manager"
       ],
-      tech:["Rust","GTK4","Wayland","Arch Linux","Hyprland"],
-      url:"https://github.com/Jackson4Rocks/GlyphOS",
+      tech:["Arch Linux","KDE Plasma 6","KWin","Qt 6 / QML","Pacman"],
+      url:"https://github.com/NidhryxOS",
       preview:"glyph",
-      previewNote:"Conceptual mock-up only — the final NidhryxOS interface may look substantially different."
+      previewNote:"Concept preview only — this is a visual direction, not a shipped NidhryxOS desktop."
     },
     {
       number:"02",
