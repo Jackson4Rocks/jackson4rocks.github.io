@@ -41,7 +41,7 @@
 
   function glyphPreview(){
     return `<div class="preview-shell preview-glyph">
-      <div class="mock-top"><span class="mock-dots"><i></i><i></i><i></i><i></i><i></i></span><b class="doto">GLYPH</b><span class="mock-wifi">wifi ▮▮▮▯</span></div>
+      <div class="mock-top"><span class="mock-dots"><i></i><i></i><i></i><i></i><i></i></span><b class="doto">NIDHRYXOS</b><span class="mock-wifi">wifi ▮▮▮▯</span></div>
       <div class="glyph-clock"><strong class="doto">09:47</strong><span>SUN · WAYLAND SESSION</span></div>
       <div class="glyph-controls">
         <div class="control-grid">
@@ -53,7 +53,7 @@
         <div class="mock-sliders"><div><small>Brightness</small><i><b style="width:78%"></b></i></div><div><small>Volume</small><i><b style="width:46%"></b></i></div></div>
         <div class="system-meters"><span>CPU ⠿⠿⠿</span><span>MEM ⠿⠿</span><span>NET ⠿⠿⠿</span></div>
       </div>
-      <div class="glyph-command"><span>⌕</span><b>glyph command</b><small>super + space</small><i></i></div>
+      <div class="glyph-command"><span>⌕</span><b>nidhryx command</b><small>super + space</small><i></i></div>
       <div class="glyph-dock"><span>◈</span><span>⌘</span><span>▤</span><span>◉</span><span>⌁</span><span>⚙</span></div>
     </div>`;
   }
