@@ -995,36 +995,11 @@ body{font-size:15px}
 .feature-preview[data-preview="retro"]{padding:0;background:#000}
 .feature-preview[data-preview="retro"] .retro98-screenshot{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:contain}
 
-/* Dismissible availability notice — centered tab attached to the navigation */
-.availability-banner{position:relative;z-index:101;width:min(560px,calc(100% - 40px));margin:-1px auto 0;border:1px solid #303030;border-top:0;border-radius:0 0 15px 15px;background:linear-gradient(180deg,#111 0%,#070707 100%);box-shadow:0 14px 38px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.025);}
-.availability-banner-inner{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;min-height:66px;padding:12px 54px;}
-.availability-mark{width:8px;height:8px;flex:0 0 auto;border:1px solid #d1d1d1;border-radius:50%;background:#929292;box-shadow:0 0 13px rgba(255,255,255,.2);}
-.availability-kicker{color:#858585;font:9px var(--font-mono);letter-spacing:.15em;text-transform:uppercase;white-space:nowrap;}
-.availability-copy{color:#e8e8e8;font-size:13px;font-weight:400;letter-spacing:-.015em;white-space:nowrap;}
-.availability-copy strong{margin-left:2px;background:linear-gradient(180deg,#fff 0%,#bdbdbd 100%);-webkit-background-clip:text;background-clip:text;color:transparent;font-family:var(--font-serif);font-size:21px;font-style:italic;font-weight:400;letter-spacing:-.025em;}
-.availability-dismiss{position:absolute;top:50%;right:13px;display:grid;place-items:center;width:30px;height:30px;padding:0;transform:translateY(-50%);border:1px solid #383838;border-radius:50%;background:#101010;color:#aaa;font:20px/1 var(--font-sans);cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s;}
-.availability-dismiss:hover{transform:translateY(-50%) rotate(90deg);border-color:#aaa;background:#eee;color:#000;}
-.availability-dismiss:focus-visible{outline:1px solid #fff;outline-offset:3px;}
-@media(max-width:640px){
-  .availability-banner{width:min(500px,calc(100% - 28px));border-radius:0 0 12px 12px;}
-  .availability-banner-inner{min-height:60px;gap:8px;padding:10px 43px 10px 12px;flex-wrap:wrap;column-gap:9px;row-gap:3px;}
-  .availability-mark{width:7px;height:7px;}
-  .availability-kicker{font-size:8px;letter-spacing:.1em;}
-  .availability-copy{font-size:11px;}
-  .availability-copy strong{font-size:19px;}
-  .availability-dismiss{right:9px;width:27px;height:27px;}
-}
-@media(max-width:360px){
-  .availability-banner-inner{min-height:58px;gap:6px;padding-left:8px;}
-  .availability-kicker{font-size:7px;}
-  .availability-copy{font-size:10px;}
-  .availability-copy strong{font-size:17px;}
-}
 </style>
 </head>
 <body>
 <div id="app"></div>
 <script src="content.js?v=20261217-nidhryxos-org"></script>
-<script src="app.js?v=20261217-nidhryxos-preview"></script>
+<script src="app.js?v=20261217-banner-removed"></script>
 </body>
 </html>
