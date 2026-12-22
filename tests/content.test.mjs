@@ -45,6 +45,10 @@ test("accessibility and reduced-motion support are present", () => {
 });
 
 
+test("the Material 3 Expressive shape-study section is absent", () => {
+  assert.doesNotMatch(app, /Material 3 Expressive|shape-study|data-shape-stage|data-shape-select/);
+});
+
 test("the VS Code profile file is displayed as ~/leon.profile without a Lua extension", () => {
   assert.match(content, /-- ~\/leon\.profile/);
   assert.doesNotMatch(content, /leon\.profile\.lua/);
