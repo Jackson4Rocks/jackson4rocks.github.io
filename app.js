@@ -291,21 +291,6 @@
             <p>Thoughtful spacing, motion, feedback and accessibility are part of the engineering.</p>
           </article>
         </div>
-        <div class="shape-study">
-          <div class="shape-stage" data-shape-stage data-shape="sunny" aria-hidden="true"></div>
-          <div class="shape-copy">
-            <small>Material 3 Expressive / Shape study</small>
-            <h3>Let the shape move.</h3>
-            <p>Expressive surfaces can change character without adding noise. Choose a form and watch the silhouette respond.</p>
-          </div>
-          <div class="shape-actions" role="group" aria-label="Choose an expressive shape">
-            <button type="button" data-shape-select="sunny" aria-pressed="true">Sunny</button>
-            <button type="button" data-shape-select="circle" aria-pressed="false">Circle</button>
-            <button type="button" data-shape-select="flower" aria-pressed="false">Flower</button>
-            <button type="button" data-shape-select="clover" aria-pressed="false">Clover</button>
-            <button type="button" data-shape-select="gem" aria-pressed="false">Gem</button>
-          </div>
-        </div>
       </section>
       <footer class="site-footer wrap"><div class="footer-wordmark">Leon <em>Sony</em></div><div class="footer-bar"><span>© 2026 Leon Sony · Jackson4Rocks</span><span>${esc(C.footer)}</span><a href="#top">Back to top ↑</a></div></footer>`;
   }
@@ -388,18 +373,6 @@
   close.addEventListener("click",closeMenu);
   sheet.querySelectorAll("a").forEach(link=>link.addEventListener("click",closeMenu));
   document.addEventListener("keydown",event=>{if(event.key==="Escape" && sheet.classList.contains("open")){closeMenu();toggle.focus();}});
-
-  const shapeStage=document.querySelector("[data-shape-stage]");
-  const shapeControls=[...document.querySelectorAll("[data-shape-select]")];
-  if(shapeStage){
-    shapeControls.forEach(button=>{
-      button.addEventListener("click",()=>{
-        const shape=button.dataset.shapeSelect;
-        shapeStage.dataset.shape=shape;
-        shapeControls.forEach(control=>control.setAttribute("aria-pressed",String(control===button)));
-      });
-    });
-  }
 
   function updateClock(){
     const node=document.querySelector(".clock-digital");
