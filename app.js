@@ -203,7 +203,7 @@
           <div class="hero-meta-row"><span>Index / 00</span><i></i><span>Linux · Android · Systems</span></div>
           <div class="hero-grid">
             <div class="hero-copy">
-              <h1 id="hero-title" class="hero-title"><span class="title-mask"><span>nvim</span></span><span class="title-mask sony"><span>~/leon.</span></span><span class="title-mask sony command-third"><span>profile</span></span></h1>
+              <h1 id="hero-title" class="hero-title"><span class="title-mask"><span>Hi, I'm</span></span><span class="title-mask sony"><span>Leon</span></span><span class="title-mask sony command-third"><span>Sony.</span></span></h1>
               <div class="hello-row"><span>↳ Hello</span><p>I'm Leon — a developer working across <b>Linux and Android</b>. I build apps, desktop environments, Android TV experiences and low-level experiments, and I like making software feel right <em>from the surface down.</em></p></div>
               <div class="hero-actions"><a class="pill-button white" href="#work">Selected work ${arrow(true)}</a>${external(C.identity.github,"github.com/Jackson4Rocks "+arrow(),"pill-button outline")}</div>
             </div>
@@ -257,18 +257,55 @@
           </div>
         </section>
       </main>
-      <section class="contribution-section wrap" aria-labelledby="contributions-title">
-        <div class="contribution-heading">
+      <section class="principles-section wrap" aria-labelledby="principles-title">
+        <div class="principles-heading">
           <div>
-            <div class="micro-label">05 / GitHub activity</div>
-            <h2 id="contributions-title">Commits, <em>one dot at a time.</em></h2>
+            <div class="micro-label">05 / How I build</div>
+            <h2 id="principles-title">Good software.<br><em>Thoughtful details.</em></h2>
           </div>
-          <a href="https://github.com/Jackson4Rocks" target="_blank" rel="noopener noreferrer">View GitHub ↗</a>
+          <p>Not every project needs another framework or another layer. I care about clear purpose, sensible engineering, and the small interactions that make software feel complete.</p>
         </div>
-        <a class="contribution-graph" href="https://github.com/Jackson4Rocks" target="_blank" rel="noopener noreferrer" aria-label="View Leon's GitHub contribution history">
-          <img src="https://raw.githubusercontent.com/Jackson4Rocks/Jackson4Rocks/output/pacman-contribution-graph-dark.svg" alt="Animated Pac-Man contribution graph showing GitHub contribution activity" loading="lazy" decoding="async">
-        </a>
-        <p class="contribution-caption">A little record of the things built, fixed, and pushed.</p>
+        <div class="principles-grid">
+          <article class="principle-card" data-reveal>
+            <small>01 / PURPOSE</small>
+            <span class="principle-icon" aria-hidden="true">◎</span>
+            <h3>Useful by design.</h3>
+            <p>Start with the job the software needs to do. Keep the interface out of its way.</p>
+          </article>
+          <article class="principle-card" data-reveal>
+            <small>02 / SYSTEMS</small>
+            <span class="principle-icon" aria-hidden="true">⌘</span>
+            <h3>Respect the system.</h3>
+            <p>Understand the platform, work with its conventions, and know what happens underneath.</p>
+          </article>
+          <article class="principle-card" data-reveal>
+            <small>03 / OPEN SOURCE</small>
+            <span class="principle-icon" aria-hidden="true">⌁</span>
+            <h3>Build in the open.</h3>
+            <p>Keep source, progress, limitations and decisions visible wherever possible.</p>
+          </article>
+          <article class="principle-card" data-reveal>
+            <small>04 / CRAFT</small>
+            <span class="principle-icon" aria-hidden="true">✳</span>
+            <h3>Care about the feel.</h3>
+            <p>Thoughtful spacing, motion, feedback and accessibility are part of the engineering.</p>
+          </article>
+        </div>
+        <div class="shape-study">
+          <div class="shape-stage" data-shape-stage data-shape="sunny" aria-hidden="true"></div>
+          <div class="shape-copy">
+            <small>Material 3 Expressive / Shape study</small>
+            <h3>Let the shape move.</h3>
+            <p>Expressive surfaces can change character without adding noise. Choose a form and watch the silhouette respond.</p>
+          </div>
+          <div class="shape-actions" role="group" aria-label="Choose an expressive shape">
+            <button type="button" data-shape-select="sunny" aria-pressed="true">Sunny</button>
+            <button type="button" data-shape-select="circle" aria-pressed="false">Circle</button>
+            <button type="button" data-shape-select="flower" aria-pressed="false">Flower</button>
+            <button type="button" data-shape-select="clover" aria-pressed="false">Clover</button>
+            <button type="button" data-shape-select="gem" aria-pressed="false">Gem</button>
+          </div>
+        </div>
       </section>
       <footer class="site-footer wrap"><div class="footer-wordmark">Leon <em>Sony</em></div><div class="footer-bar"><span>© 2026 Leon Sony · Jackson4Rocks</span><span>${esc(C.footer)}</span><a href="#top">Back to top ↑</a></div></footer>`;
   }
@@ -351,6 +388,18 @@
   close.addEventListener("click",closeMenu);
   sheet.querySelectorAll("a").forEach(link=>link.addEventListener("click",closeMenu));
   document.addEventListener("keydown",event=>{if(event.key==="Escape" && sheet.classList.contains("open")){closeMenu();toggle.focus();}});
+
+  const shapeStage=document.querySelector("[data-shape-stage]");
+  const shapeControls=[...document.querySelectorAll("[data-shape-select]")];
+  if(shapeStage){
+    shapeControls.forEach(button=>{
+      button.addEventListener("click",()=>{
+        const shape=button.dataset.shapeSelect;
+        shapeStage.dataset.shape=shape;
+        shapeControls.forEach(control=>control.setAttribute("aria-pressed",String(control===button)));
+      });
+    });
+  }
 
   function updateClock(){
     const node=document.querySelector(".clock-digital");
