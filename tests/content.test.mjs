@@ -45,11 +45,11 @@ test("accessibility and reduced-motion support are present", () => {
 });
 
 
-test("the profile and editor preferences remain in the about content", () => {
-  assert.match(content, /Visual Studio Code · Neovim \(side\)/);
-  assert.match(content, /Arch Linux/);
+test("the VS Code profile file is displayed as ~/leon.profile without a Lua extension", () => {
+  assert.match(content, /-- ~\/leon\.profile/);
+  assert.doesNotMatch(content, /leon\.profile\.lua/);
+  assert.match(app, /Visual Studio Code — <b>~\/leon\.profile<\/b>/);
   assert.doesNotMatch(app, /leon\.profile\.lua/);
-  assert.match(app, /hero-visual/);
 });
 
 test("Retro98 is featured with its v1.0 APK download", () => {
@@ -66,12 +66,10 @@ test("new Linux projects and utilities are represented", () => {
 });
 
 
-test("the portfolio includes an interactive Material 3 Expressive shape playground", () => {
-  assert.match(app, /shape-playground/);
-  assert.match(app, /data-shape-select/);
-  assert.match(app, /aria-live="polite"/);
-  assert.doesNotMatch(app, /pacman-contribution-graph/);
-  assert.match(html, /kuma-m3e\.css/);
+test("the website includes the same animated Pac-Man contribution graph as the profile README", () => {
+  assert.match(app, /pacman-contribution-graph-dark\.svg/);
+  assert.match(app, /Animated Pac-Man contribution graph/);
+  assert.match(index, /\.contribution-graph img/);
 });
 
 
